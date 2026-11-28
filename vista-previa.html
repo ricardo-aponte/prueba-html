@@ -1,49 +1,14 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ÉLÉGANCE | Calzado clásico masculino</title><link rel="icon" href="assets/favicon.svg">
-<style>
-:root{--ink:#111318;--wine:#702536;--gold:#bd965d;--ivory:#f4eee5;--navy:#18283b}
-*{box-sizing:border-box}body{margin:0;font:16px/1.55 Arial,sans-serif;color:var(--ink);background:var(--ivory)}
-header{background:#111318;color:#f8f0e5;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:16px;position:sticky;top:0;z-index:10}
-.brand{font: bold 25px Georgia,serif;letter-spacing:3px;color:#e6c48d}.brand small{display:block;font:10px Arial;letter-spacing:2px;color:#eee}
-nav a{color:#f6ead7;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{min-height:480px;background:linear-gradient(90deg,rgba(10,12,16,.93),rgba(10,12,16,.3)),url('assets/banner-principal.png') center/cover;display:flex;align-items:center;color:white;padding:7%}
-.hero div{max-width:520px}.eyebrow{color:#d7b47c;letter-spacing:3px;text-transform:uppercase;font-size:12px}
-h1,h2,h3{font-family:Georgia,serif}h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:10px 0}.hero p{font-size:19px;color:#eee}
-.btn{display:inline-block;background:var(--gold);color:#111;padding:13px 22px;border-radius:3px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
-section{padding:58px 6%}.dark{background:var(--ink);color:#f5eee5}.center{text-align:center}.gold{color:var(--gold)}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.value{padding:22px;border:1px solid #9b7849;border-radius:8px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:white;border-radius:9px;overflow:hidden;box-shadow:0 7px 20px #0001}.product img{width:100%;height:215px;object-fit:cover}.product div{padding:16px}.price{font-weight:bold;color:var(--wine);font-size:20px}
-.promo{background:linear-gradient(100deg,#4e1724,#17191d);color:#f5e8d5;text-align:center;padding:32px}.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.gallery img{width:100%;height:170px;object-fit:cover;border-radius:7px}
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.feature img{max-width:100%}
-footer{background:#0d0f12;color:#eee;padding:35px 6%;text-align:center}
-.chat{position:fixed;right:18px;bottom:18px;z-index:20}.chat button{background:var(--wine);color:white;border:0;border-radius:30px;padding:15px;cursor:pointer}.chatbox{display:none;width:290px;background:white;border-radius:12px;box-shadow:0 8px 35px #0004;padding:14px;margin-bottom:8px}.chatbox.show{display:block}.chatbox button{border-radius:5px;padding:7px;margin:3px}
-#detail{display:none;position:fixed;inset:0;background:#0009;z-index:30;align-items:center;justify-content:center;padding:20px}#detail .panel{background:var(--ivory);max-width:650px;padding:25px;border-radius:10px}
-.infographic{background:#1a1d23;border-radius:12px;padding:20px;color:#fff}.infographic button{margin:5px;background:#bd965d;border:0;padding:9px;cursor:pointer}
-@media(max-width:800px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.values,.feature{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:500px){.grid{grid-template-columns:1fr}.hero{min-height:420px}}
-</style></head><body>
-<header><div class="brand">ÉLÉGANCE<small>CALZADO CLÁSICO MASCULINO</small></div><nav><a href="#inicio">Inicio</a><a href="#empresa">Nuestra empresa</a><a href="#productos">Productos</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a></nav><a class="btn" href="https://wa.me/59173318330">WhatsApp</a></header>
-<main id="inicio"><div class="hero"><div><div class="eyebrow">Elegancia en cada detalle</div><h1>El estilo está en cada paso.</h1><p>Descubre nuestra colección de calzado clásico masculino y encuentra el modelo ideal para cada ocasión.</p><a class="btn" href="#productos">EXPLORAR COLECCIÓN →</a></div></div>
-<section class="dark" id="empresa"><p class="eyebrow">Nuestra esencia</p><h2>Tradición, presencia y distinción.</h2><p>En ÉLÉGANCE creemos que un buen par de zapatos no solo completa tu vestimenta: expresa personalidad, cuidado y confianza.</p><div class="values"><article class="value"><h3 class="gold">Misión</h3><p>Ofrecer calzado clásico masculino con diseños elegantes, atención cercana y una experiencia de compra confiable.</p></article><article class="value"><h3 class="gold">Visión</h3><p>Ser una marca reconocida en Bolivia por su estilo, calidad de servicio y compromiso con cada cliente.</p></article><article class="value"><h3 class="gold">Valores</h3><p>Elegancia, calidad, responsabilidad, honestidad, compromiso y confianza.</p></article></div></section>
-<section id="productos"><div class="center"><p class="eyebrow">Colección ÉLÉGANCE</p><h2>Nuestros productos</h2><p>Seis diseños para acompañar cada ocasión con distinción.</p></div><div class="grid" id="products"></div></section>
-<div class="promo"><p class="eyebrow">Edición especial</p><h2>Camina con elegancia</h2><p>Consulta por disponibilidad, tallas y promociones vigentes.</p><a class="btn" href="https://wa.me/59173318330?text=Hola%2C%20quiero%20conocer%20las%20promociones%20de%20%C3%89L%C3%89GANCE">Consultar promoción</a></div>
-<section id="galeria"><div class="center"><p class="eyebrow">Inspiración y estilo</p><h2>Galería ÉLÉGANCE</h2><p>Una selección visual de calzado, atuendos y ocasiones formales.</p></div><div class="gallery"><img src="assets/galeria-modelo-1.jpg" alt="Modelo mostrando calzado formal"><img src="assets/galeria-modelo-2.jpg" alt="Modelo mostrando zapatos vino"><img src="assets/galeria-modelo-3.jpg" alt="Representante de ÉLÉGANCE"><img src="assets/galeria-modelo-4.jpg" alt="Detalle de zapatos clásicos"><img src="assets/galeria-modelo-5.jpg" alt="Modelo con zapatos azul marino"></div></section>
-<section class="dark"><div class="feature"><div><p class="eyebrow">Conoce el clásico</p><h2>Oxford Brogue</h2><p>Un diseño distinguido por su estructura cerrada, perforaciones decorativas y acabado pulido. Combina con traje, pantalón de vestir y ocasiones especiales.</p><div class="infographic"><h3>Infografía interactiva</h3><button onclick="info('Capellada','La parte superior que cubre el empeine y define el diseño del zapato.')">Capellada</button><button onclick="info('Cordones','Permiten ajustar el calzado al pie y mantener una sujeción firme.')">Cordones</button><button onclick="info('Suela','La base que aporta estabilidad y contacto con el suelo.')">Suela</button><button onclick="info('Brogue','Perforaciones decorativas que aportan identidad al diseño.')">Detalles Brogue</button><p id="infotext">Selecciona una parte del zapato para conocer su función.</p></div></div><img src="assets/brogue-imperial.jpg" alt="Oxford Brogue negro"></div></section>
-<section id="contacto"><div class="center"><p class="eyebrow">Estamos para ayudarte</p><h2>Atención personalizada</h2><p>Pedidos y consultas por WhatsApp: <b>73318330</b></p><img src="assets/qr-whatsapp.png" width="150" alt="Código QR de WhatsApp"><p><a class="btn" href="https://wa.me/59173318330">ESCRÍBENOS POR WHATSAPP</a></p><p>También puedes responder nuestro formulario de calidad cuando esté conectado a Google Forms.</p></div></section>
-</main><footer><div class="brand">ÉLÉGANCE</div><p>El estilo está en cada paso.</p><p>Bolivia · WhatsApp 73318330</p><small>Precios referenciales del proyecto. Confirmar disponibilidad antes de comprar.</small></footer>
-<div class="chat"><div class="chatbox" id="chatbox"><b>Asistente ÉLÉGANCE</b><p>¡Hola! ¿Qué deseas consultar?</p><button onclick="chat('productos')">Productos</button><button onclick="chat('precios')">Precios</button><button onclick="chat('tallas')">Tallas</button><button onclick="chat('envíos')">Envíos</button><p id="chatanswer"></p><a href="https://wa.me/59173318330">Hablar con un asesor</a></div><button onclick="document.getElementById('chatbox').classList.toggle('show')">✦ Chat ÉLÉGANCE</button></div>
-<div id="detail" onclick="if(event.target.id==='detail')this.style.display='none'"><div class="panel"><button onclick="document.getElementById('detail').style.display='none'">Cerrar ✕</button><div id="detailbody"></div></div></div>
-<script>
-const items=[
-['Oxford Classic','Negro','Bs 450','Zapato Oxford de silueta clásica y acabado negro brillante.','oxford-classic.jpg'],
-['Derby Executive','Vino','Bs 420','Diseño Derby en tono vino profundo, elegante y versátil.','derby-executive.jpg'],
-['Brogue Imperial','Negro','Bs 480','Perforaciones decorativas y acabado pulido para ocasiones especiales.','brogue-imperial.jpg'],
-['Oxford Navy','Azul marino','Bs 460','Alternativa sobria al negro, ideal para un estilo distinguido.','oxford-navy.jpg'],
-['Mocassino Marfil','Marfil','Bs 390','Mocasín de líneas depuradas para conjuntos formales ligeros.','mocassino-marfil.jpg'],
-['Derby Rose','Rosado suave','Bs 410','Un tono empolvado con personalidad y elegancia discreta.','derby-rose.jpg']];
-document.getElementById('products').innerHTML=items.map((p,i)=>`<article class="product"><img src="assets/${p[4]}" alt="${p[0]}"><div><h3>${p[0]}</h3><p>${p[1]}</p><p class="price">${p[2]}</p><button class="btn" onclick="showProduct(${i})">Ver detalles</button></div></article>`).join('');
-function showProduct(i){let p=items[i];document.getElementById('detailbody').innerHTML=`<h2>${p[0]}</h2><img src="assets/${p[4]}" style="width:100%;max-height:250px;object-fit:contain"><h3>${p[2]}</h3><p>${p[3]}</p><p>Color: ${p[1]} · Tallas referenciales: 38–44 (consultar disponibilidad).</p><a class="btn" href="https://wa.me/59173318330?text=Hola%20%C3%89L%C3%89GANCE%2C%20quiero%20consultar%20por%20${encodeURIComponent(p[0])}">Pedir por WhatsApp</a>`;document.getElementById('detail').style.display='flex'}
-function info(t,d){document.getElementById('infotext').innerHTML='<b>'+t+':</b> '+d}
-function chat(q){let a={productos:'Tenemos seis modelos: Oxford Classic, Derby Executive, Brogue Imperial, Oxford Navy, Mocassino Marfil y Derby Rose.',precios:'Los precios del catálogo van desde Bs 390 hasta Bs 480.',tallas:'Las tallas referenciales son 38 a 44. Consulta existencias por WhatsApp.',envíos:'Consulta cobertura, costo y tiempo de entrega directamente con nuestro equipo.'};document.getElementById('chatanswer').textContent=a[q]}
-</script></body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <title>ÉLÉGANCE | Redirigiendo...</title>
+  <script>window.location.replace('index.html');</script>
+</head>
+<body style="font-family:Arial,sans-serif;background:#f4eee5;color:#111318;padding:40px;text-align:center">
+  <p>Redirigiendo a la página principal de <b>ÉLÉGANCE</b>...</p>
+  <p><a href="index.html">Haz clic aquí si no redirige automáticamente</a>.</p>
+</body>
+</html>
